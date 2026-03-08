@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body{
+    font-family: "Poppins", sans-serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+#div{
+    text-align: center;
+    padding-top: 100px;
+}
+#title{
+    padding-right: 80px;
+}
+#inp{
+    width: 280px;
+    height: 30px;
+    border-radius: 10px;
+    border-color: blueviolet;
+}
+#task-list{
+    padding-right: 80px;
+    padding-top: 20px;
+
+}
+ul li span{
+    padding-left: 320px;
+    text-align: center;
+    
+}
+button{
+     width: 80px;
+    height: 30px;
+    border-radius: 5px;
+    background-color: blueviolet;
+    color: white;
+    font-size: 14px;
+
+}
+#inp[placeholder="Add note..."] {
+    padding-left: 20px;
+
+}
+ul li{
+    list-style: none;
+    position: relative;
+    padding-left: 25px;
+    cursor: pointer;
+}
+ul li::before{
+    content: "";
+    position: absolute;
+    height: 15px;
+    width: 15px;
+    border-radius: 50%;
+    border: 2px solid gray;
+    left: 520px;
+    top: 3px;
+}
